@@ -1,0 +1,62 @@
+---
+layout: cv
+title: Thomas Stroops' CV
+---
+# ThomasStroops
+Aspiring game designer
+
+<div id="webaddress">
+<a href="tomstroops@gmail.com">tomstroops@gmail.com</a>
+</div>
+
+
+## Currently
+
+Trying to afford college
+
+### Specialized in
+
+Nothing so far.
+
+
+### Research interests
+
+Wish I had them.
+
+
+## Education
+
+`2024-2028`
+__BYU-I, Rexburg__
+
+
+
+## Awards
+
+Good question
+
+
+## Publications
+
+None whatsoever
+
+### Journals
+
+Are we serious?
+
+### Patents
+
+Who wrote this?
+
+
+## Occupation
+
+Student
+`2024-2026`
+__BYU-I__, Rexburg
+
+
+
+<!-- ### Footer
+
+Last updated: April 2026 -->
